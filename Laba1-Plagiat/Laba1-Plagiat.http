@@ -1,0 +1,6 @@
+@Laba1_Plagiat_HostAddress = http://localhost:5171
+
+GET {{Laba1_Plagiat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
