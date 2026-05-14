@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Laba1-Plagiat/Laba1-Plagiat.csproj" />
+  <Project Path="PlagiarismChecker.Application/PlagiarismChecker.Application.csproj" Id="5c97ad59-2824-4358-9179-2c7775c1f75c" />
+  <Project Path="PlagiarismChecker.Domain/PlagiarismChecker.Domain.csproj" Id="7a865786-72d7-43cd-8614-01908372ce66" />
+  <Project Path="PlagiarismChecker.Infrastructure/PlagiarismChecker.Infrastructure.csproj" Id="b85ce3a2-1757-412d-bc81-ef260fa5a29b" />
+  <Project Path="PlagiarismChecker.Tests/PlagiarismChecker.Tests.csproj" Id="6b8853be-0a72-4d1b-be6e-117324d3170a" />
+</Solution>
